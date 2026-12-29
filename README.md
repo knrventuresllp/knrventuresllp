@@ -1,50 +1,40 @@
 <div align="center">
-  <a href="https://krveindia.com"><img src="./header.svg" width="100%" alt="Knr, founder of KRVE India, Jaipur"></a>
+  <a href="https://knr.ventures"><img src="./header.svg" width="100%" alt="KNR Ventures LLP and KRVE India, Jaipur"></a>
+
+  <br><br>
+
+  <a href="https://knr.ventures"><img src="https://img.shields.io/badge/KNR_Ventures-Website-14246B?style=for-the-badge" alt="KNR Ventures website"></a>
+  <a href="https://krveindia.com"><img src="https://img.shields.io/badge/KRVE_India-Shop_Now-8A3B24?style=for-the-badge" alt="Shop KRVE India"></a>
 </div>
 
-### 👋 About Me
+### Made in Jaipur, from design to delivery
 
-- 🏢 Founder of **KRVE India**, a women’s fashion D2C brand (co-ord sets, dresses, tops)
-- 🧵 **KNR Ventures LLP**, apparel manufacturer and exporter
-- 🛒 Built the KRVE India Shopify store from scratch
-- 📍 Jaipur, India
+I run **KNR Ventures LLP**, an apparel manufacturer and exporter, and **KRVE India**, our women’s fashion D2C brand.
 
-### 🏷️ Care Label
+| 🏭 KNR Ventures | 👗 KRVE India |
+|:--|:--|
+| Apparel manufacturing | Co-ord sets |
+| Private label | Dresses |
+| Exports | Tops |
 
-```text
-COMPOSITION   40% Design · 30% E-commerce · 30% Manufacturing
-ORIGIN        Jaipur, India
-WASH CARE     Handle with chai ☕
-DO NOT        Ship without quality check
-```
+### 🧵 From thread to doorstep
 
-### 🧵 From Thread to Doorstep
+| 01 | 02 | 03 | 04 | 05 |
+|:-:|:-:|:-:|:-:|:-:|
+| ✏️ Design | ✂️ Stitch | 📸 Shoot | 🛒 Sell | 📦 Deliver |
 
-```mermaid
-flowchart LR
-  A[✏️ Design] --> B[✂️ Stitch] --> C[📸 Shoot] --> D[🛒 Shopify] --> E[📦 Deliver]
-```
+### 🛠️ What I work with
 
-### 🛠️ Toolkit
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 
-| Area | Tools |
-|---|---|
-| Store | Shopify, Liquid |
-| Web | HTML, CSS, JavaScript |
-| Marketing | Meta Ads |
-| Payments | Razorpay |
-
-### 👗 Collection
-
-| Drop | Details |
-|---|---|
-| **[KRVE India](https://krveindia.com)** | Co-ord sets, dresses, tops |
-| **KNR Ventures** | Apparel manufacturing and exports |
-
-### 📊 GitHub Activity
+---
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=gruvbox&hide_border=true" alt="GitHub streak">
+  <b>Private label or wholesale enquiry?</b><br>
+  <a href="https://knr.ventures/contact">Request a quote →</a>
 </div>
-
-<div align="center"><sub>✦ Wholesale or collab? Let’s stitch something together. ✦</sub></div>
